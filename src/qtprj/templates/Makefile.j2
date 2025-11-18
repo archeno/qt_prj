@@ -1,0 +1,13 @@
+clean:
+	rm -rf build/ install_dir/
+config:
+	cmake -B build -G "Ninja" -DCMAKE_INSTALL_PREFIX=install_dir
+build:
+	cmake --build build
+
+install:
+	cmake --install build 
+
+run:
+	cmake --build build --target run
+.PHONY: clean config build run install

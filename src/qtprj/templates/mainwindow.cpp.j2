@@ -1,0 +1,17 @@
+#include "mainwindow.h"
+#include "ui_mainwindow.h"
+
+MainWindow::MainWindow(QWidget *parent)
+    : QMainWindow(parent)
+    , ui(new Ui::MainWindow)
+{
+    ui->setupUi(this);
+
+    // 示例：设置窗口标题
+    this->setWindowTitle("{{ project_name }}");
+}
+
+MainWindow::~MainWindow()
+{
+    delete ui;
+}

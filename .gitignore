@@ -1,0 +1,11 @@
+node_modules/
+cache/
+.vscode/
+dist/
+build/
+out/
+.DS_Store
+coverage/
+*.log
+.env
+cache/
